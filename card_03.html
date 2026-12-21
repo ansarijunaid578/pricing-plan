@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing plans</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 15px;
+       
+        min-height: 100vh;
+        background-color: #eef2fb;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .card-container {
+      
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: stretch;
+       
+        width: 100%;
+        gap: 25px;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        background-color: #ffffff;
+        border: 2px solid #e2e2e5; 
+        width: min(300px, 100%);
+        border-radius: 25px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+      }
+
+        .card-pro {
+            border: 2px solid #1554d1; 
+        }
+
+      .card-top {
+        height: 25px;
+      }
+
+      .most-popular {
+       
+        margin: 0;
+       
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 400;
+        border-radius: 8px;
+        padding: 5px 10px;
+        color: #1554d1;
+        background-color: #e6eefc;
+      }
+
+      .plan-name {
+        font-size: 19px;
+        font-weight: 700;
+        color: #1d1d1f;
+        margin: 0;
+        margin-top: 19px;
+      
+      }
+
+      .price-month {
+       
+        font-size: 14px;
+        font-weight: 400;
+        margin: 0px;
+        margin-top: 8px;
+        margin-bottom: 15px;
+        color: #6b6b70;
+      }
+      .price {
+        font-size: 40px;
+        font-weight: 700;
+        color: #1d1d1f;
+      }
+      .divider {
+        border: 0;
+        border-top: 1px solid #e2e2e5;
+        margin: 16px 0 0;
+      }
+
+      .features {
+        list-style: none; 
+        padding: 14px 0 0;
+        margin: 0 0 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex: 1; /* allows the list to grow and fill the available space */
+      }
+
+      .features li {
+        display: flex; 
+        align-items: center;
+        gap: 8px;
+      }
+
+      .features svg {
+        width: 18px;
+        height: 18px;
+        fill: none;
+        stroke: #1f8a3b; /* green */
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex-shrink: 0;
+      }
+
+      .btn-primary {
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #1554d1;
+        padding: 12px;
+        border-radius: 20px;
+
+        background-color: #1554d1;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 400;
+      }
+      .btn-primary:hover {
+        background-color: #07255c;
+      }
+
+      .btn {
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 12px;
+        border-radius: 20px;
+
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #fff;
+        border: 1px solid #e2e2e5;
+        color: #1d1d1f;
+      }
+      .btn:hover {
+        background-color: #fff;
+        border-color: #1554d1;
+        color: #1554d1;
+        transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card-container">
+      <article class="card card-pro">
+        <div class="card-top">
+          <span class="most-popular">Most popular</span>
+        </div>
+        <h3 class="plan-name">Pro plan</h3>
+        <p class="price-month"><strong class="price">$12</strong> / month</p>
+        <hr class="divider" />
+        <ul class="features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">             
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            10 Projects
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            Priority support
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            Custom domain
+          </li>
+      
+        </ul>
+        <a href="#" class="btn-primary">Choose plan</a>
+      </article>
+
+
+
+
+
+
+
+
+      <article class="card">
+        <div class="card-top"></div>
+
+        <h3 class="plan-name">Basic plan</h3>
+        <p class="price-month"><strong class="price">$0</strong> / month</p>
+        <hr class="divider" />
+        <ul class="features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            3 Projects
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            Community support
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            Free subdomain
+          </li>
+        </ul>
+        <a href="#" class="btn">Get started</a>
+      </article>
+
+
+
+
+
+
+
+      <article class="card">
+        <div class="card-top"></div>
+
+        <h3 class="plan-name">Team plan</h3>
+        <p class="price-month"><strong class="price">$29</strong> / month</p>
+        <hr class="divider" />
+        <ul class="features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            Unlimited Projects
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            24/7 support
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12l5 5L20 7" />
+            </svg>
+            Team collaboration
+          </li>
+        </ul>
+        <a href="#" class="btn">Choose plan</a>
+      </article>
+    </div>
+  </body>
+</html>
